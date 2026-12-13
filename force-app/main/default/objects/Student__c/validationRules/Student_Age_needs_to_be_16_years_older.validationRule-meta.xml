@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Student_Age_needs_to_be_16_years_older</fullName>
+    <active>true</active>
+    <errorConditionFormula>Age__c &lt; 16 &amp;&amp; RecordType.DeveloperName != &apos;Non_Privileged&apos;</errorConditionFormula>
+    <errorDisplayField>Date_of_Birth__c</errorDisplayField>
+    <errorMessage>Student cannot be younger than 16</errorMessage>
+</ValidationRule>

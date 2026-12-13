@@ -1,0 +1,13 @@
+DataTypeDemo demo = new DataTypeDemo('John Doe', 30, true, 50000.0, Date.newInstance(1993, 1, 1), Datetime.now());
+demo.setName('Apple');
+demo.setAge(100);
+demo.setIsActive(false);
+demo.setSalary(75000.0);
+demo.setBirthDate(Date.newInstance(2000, 1, 1));
+demo.setLastLogin(Datetime.now());
+System.debug('Name: ' + demo.getName());
+System.debug('Age: ' + demo.getAge());
+System.debug('Is Active: ' + demo.getIsActive());
+System.debug('Salary: ' + demo.getSalary());
+System.debug('Birth Date: ' + demo.getBirthDate());
+System.debug('Last Login: ' + demo.getLastLogin());

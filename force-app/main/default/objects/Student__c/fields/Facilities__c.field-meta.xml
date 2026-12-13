@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Facilities__c</fullName>
+    <label>Facilities</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>50% Fee Rebate</fullName>
+                <default>false</default>
+                <label>50% Fee Rebate</label>
+            </value>
+            <value>
+                <fullName>50% Transport Charges Discount</fullName>
+                <default>false</default>
+                <label>50% Transport Charges Discount</label>
+            </value>
+            <value>
+                <fullName>Doubt Sessions</fullName>
+                <default>false</default>
+                <label>Doubt Sessions</label>
+            </value>
+            <value>
+                <fullName>Elective Subjects</fullName>
+                <default>false</default>
+                <label>Elective Subjects</label>
+            </value>
+            <value>
+                <fullName>Extra Classes</fullName>
+                <default>false</default>
+                <label>Extra Classes</label>
+            </value>
+            <value>
+                <fullName>Home Classes</fullName>
+                <default>false</default>
+                <label>Home Classes</label>
+            </value>
+            <value>
+                <fullName>Homework Assistance</fullName>
+                <default>false</default>
+                <label>Homework Assistance</label>
+            </value>
+            <value>
+                <fullName>Online Classes</fullName>
+                <default>false</default>
+                <label>Online Classes</label>
+            </value>
+            <value>
+                <fullName>School Transport</fullName>
+                <default>false</default>
+                <label>School Transport</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
