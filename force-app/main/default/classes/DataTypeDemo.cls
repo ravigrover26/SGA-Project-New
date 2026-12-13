@@ -5,16 +5,21 @@ public with sharing class DataTypeDemo {
     public Decimal salary;
     public Date birthDate;
     public Datetime lastLogin;
-    public DataTypeDemo(String name, Integer age, Boolean isActive, Decimal salary, Date birthDate, Datetime lastLogin) {
+    public String emailAddress;
+    public DataTypeDemo(String name, Integer age, Boolean isActive, Decimal salary, Date birthDate, Datetime lastLogin, String emailAddress) {
         this.name = name;
         this.age = age;
         this.isActive = isActive;
         this.salary = salary;
         this.birthDate = birthDate;
         this.lastLogin = lastLogin;
+        this.emailAddress = emailAddress;
     }
     public String getName() {
         return this.name;
+    }
+    public String getEmail() {
+        return this.emailAddress;
     }
     public Integer getAge() {
         return this.age;
@@ -34,6 +39,9 @@ public with sharing class DataTypeDemo {
 
     public void setName(String name) {
         this.name = name;
+    }
+    public void setEmail(String email) {
+        this.emailAddress = email;
     }
     public void setAge(Integer age) {
         this.age = age;
